@@ -33,7 +33,8 @@ detector = HandDetector(maxHands=1, detectionCon=0.8)
 hands, img = detector.findHands(img)
 ```
 
-![Untitled](Monocam%203D%20Hand%20Motion%20Control%20for%20Virtual%20Environ%204b5e7161c0f149dfa5cea677afed61f7/Untitled.png)
+![Untitled](https://github.com/Grad-Project-Team6/3DHandTracking_Python/assets/92291084/7c5221b0-53a7-4bfa-9b73-11e80225de3f)
+
 
 ---
 
@@ -41,7 +42,8 @@ hands, img = detector.findHands(img)
 
 Initially, we employed stationary reference points in our hands.
 
-![Mediapipe based finger & hand coordinate numbers](Monocam%203D%20Hand%20Motion%20Control%20for%20Virtual%20Environ%204b5e7161c0f149dfa5cea677afed61f7/Untitled%201.png)
+![Mediapipe based finger & hand coordinate numbers](https://github.com/Grad-Project-Team6/3DHandTracking_Python/assets/92291084/b32c0db1-c011-46cc-b4a4-4e2d009fa451)
+
 
 Mediapipe based finger & hand coordinate numbers
 
@@ -179,7 +181,9 @@ brief video demonstrations
 
 One of the unexpected problems we encountered, was that as an object approached the camera, its size was measured significantly larger, and movement of z-axis was unable.
 
-[no distance.mp4](Monocam%203D%20Hand%20Motion%20Control%20for%20Virtual%20Environ%204b5e7161c0f149dfa5cea677afed61f7/no_distance.mp4)
+
+https://github.com/Grad-Project-Team6/3DHandTracking_Python/assets/92291084/2f5045f9-050a-42c3-989c-c90574847ac6
+
 
 To address this issue, we made an algorithm for size variations based on distance. We proportionally reduced the size of the hand based on the measured distance.
 
@@ -214,7 +218,7 @@ Additionally, We considered the entire hand as a single shape and determined its
 
 Although not perfect, it is clear that the size variation has significantly reduced, and the hand's movement along the z-axis based on distance has become possible.
 
-[with distance.mp4](Monocam%203D%20Hand%20Motion%20Control%20for%20Virtual%20Environ%204b5e7161c0f149dfa5cea677afed61f7/with_distance.mp4)
+
 
 ---
 
