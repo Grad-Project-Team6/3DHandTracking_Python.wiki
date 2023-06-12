@@ -1,4 +1,4 @@
-# Monocam 3D Hand Motion Control for Virtual Environment in PCs
+# Monocam 3D Hand Motion Control for Virtual Environment
 
 ## 0. Description of Product
 
