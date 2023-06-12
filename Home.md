@@ -219,6 +219,8 @@ Additionally, We considered the entire hand as a single shape and determined its
 Although not perfect, it is clear that the size variation has significantly reduced, and the hand's movement along the z-axis based on distance has become possible.
 
 
+https://github.com/Grad-Project-Team6/3DHandTracking_Python/assets/92291084/271be86d-ec75-43a4-8698-403a9beda23f
+
 
 ---
 
@@ -226,7 +228,9 @@ Although not perfect, it is clear that the size variation has significantly redu
 
 We created various objects such as switches, buttons, and sphere objects to test the potential applications of our product. These objects allowed us to explore interactive scenarios where users could manipulate virtual elements using hand gestures.
 
-[interaction.mp4](Monocam%203D%20Hand%20Motion%20Control%20for%20Virtual%20Environ%204b5e7161c0f149dfa5cea677afed61f7/interaction.mp4)
+
+https://github.com/Grad-Project-Team6/3DHandTracking_Python/assets/92291084/ffb3f150-b1b6-4020-96bf-45f5b578e63c
+
 
 ---
 
@@ -252,13 +256,13 @@ Finally, it appears necessary to explore methods to improve the performance in t
 
 With the ability to control and play games using hands instead of a mouse, it provides a more convenient and intuitive gaming experience. The absence of additional hardware requirements makes it more accessible for gamers.
 
-![[https://www.protocol.com/bulletins/meta-oculus-studios-game-developer](https://www.protocol.com/bulletins/meta-oculus-studios-game-developer)](Monocam%203D%20Hand%20Motion%20Control%20for%20Virtual%20Environ%204b5e7161c0f149dfa5cea677afed61f7/Untitled%202.png)
+![https://www.protocol.com/bulletins/meta-oculus-studios-game-developer](https://github.com/Grad-Project-Team6/3DHandTracking_Python/assets/92291084/9b10495e-ebb9-4b21-baed-57762fa51aeb)
 
-[https://www.protocol.com/bulletins/meta-oculus-studios-game-developer](https://www.protocol.com/bulletins/meta-oculus-studios-game-developer)
 
 Indeed, the introduction and adoption of such technology can bring vitality to the virtual reality (VR), and augmented reality (AR)(we will call it “Meteverse”). By eliminating the need for expensive dedicated hardware and relying on existing camera-equipped devices, this technology can serve as a solution to make the metaverse more accessible to a wider audience, accelerating their adoption and bringing these immersive technologies closer to mainstream use.
 
-![Apple Vision Pro (image credit : Apple)](Monocam%203D%20Hand%20Motion%20Control%20for%20Virtual%20Environ%204b5e7161c0f149dfa5cea677afed61f7/Untitled%203.png)
+![Apple Vision Pro (image credit : Apple)](https://github.com/Grad-Project-Team6/3DHandTracking_Python/assets/92291084/38346451-478d-4157-b73c-d4c8cbca9850)
+
 
 Apple Vision Pro (image credit : Apple)
 
@@ -268,7 +272,8 @@ Apple Vision Pro (image credit : Apple)
 
 If hand gestures are used for manipulating and interacting with models, it can offer a more intuitive and efficient workflow, potentially increasing productivity in modeling tasks.
 
-![[https://www.youtube.com/watch?v=xH9MNcjYQgA](https://www.youtube.com/watch?v=xH9MNcjYQgA)](Monocam%203D%20Hand%20Motion%20Control%20for%20Virtual%20Environ%204b5e7161c0f149dfa5cea677afed61f7/Untitled%204.png)
+![Untitled 4](https://github.com/Grad-Project-Team6/3DHandTracking_Python/assets/92291084/b5b61741-bf88-4e45-8d85-42408203a2c4)
+
 
 [https://www.youtube.com/watch?v=xH9MNcjYQgA](https://www.youtube.com/watch?v=xH9MNcjYQgA)
 
@@ -278,9 +283,8 @@ If hand gestures are used for manipulating and interacting with models, it can o
 
 Similar to how the computing paradigm has shifted from traditional mouse and keyboard to virtual keyboards and touch screens, a computing paradigm can now be shifted to ‘hands’. This could enable computing tasks without the need for separate hardware, providing more flexibility and accessibility.
 
-![[https://www.cgrecord.net/2013/04/iron-man-ii-hologram-suits.html](https://www.cgrecord.net/2013/04/iron-man-ii-hologram-suits.html)](Monocam%203D%20Hand%20Motion%20Control%20for%20Virtual%20Environ%204b5e7161c0f149dfa5cea677afed61f7/Untitled%205.png)
+![Untitled 5](https://github.com/Grad-Project-Team6/3DHandTracking_Python/assets/92291084/aa317804-a4a3-49a8-ad44-aa0b357c96f4)
 
-[https://www.cgrecord.net/2013/04/iron-man-ii-hologram-suits.html](https://www.cgrecord.net/2013/04/iron-man-ii-hologram-suits.html)
 
 ---
 
