@@ -15,15 +15,19 @@ In conclusion, the Monocam 3D handtracking module is a technology that has the p
 ## 1. Development Description
 
 > describtion of codes and how we done it.
+[ → to article](https://github.com/Grad-Project-Team6/3DHandTracking_Python/wiki/1.-Development-Description)
 
 ## 2. Demonstrations
 
 > brief video demonstrations
+[ → to article](https://github.com/Grad-Project-Team6/3DHandTracking_Python/wiki/2.-Demonstrations)
 
 ## 3. Future Plans
 
 > revisions needed for this product & what can be done
+[ → to article](https://github.com/Grad-Project-Team6/3DHandTracking_Python/wiki/3.-Future-Plans)
 
 ## 4. Marketing Plan
 
 > how to make sales out of this?
+[ → to article](https://github.com/Grad-Project-Team6/3DHandTracking_Python/wiki/4.-Marketing-Plan)
