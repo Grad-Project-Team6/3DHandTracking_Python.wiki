@@ -2,7 +2,7 @@
 
 ## 0. Description of Product
 
-> Monocam 3D Hand Motion Control’ module is a technology that enables users to interact with virtual environments in PCs using hand gestures. It is a compact and efficient module that can be easily integrated into PCs to create an immersive and interactive experience for users.
+> Monocam 3D Hand Motion Control module is a technology that enables users to interact with virtual environments in PCs using hand gestures. It is a compact and efficient module that can be easily integrated into PCs to create an immersive and interactive experience for users.
 
 This technology uses computer vision algorithms to track the movements of the user's hands in real-time. It captures the movements of the hand and translates them into coordinates for the virtual environment. This allows users to interact with objects in the virtual space, navigate menus, and perform other tasks using hand gestures.
 
