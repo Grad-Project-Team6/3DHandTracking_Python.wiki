@@ -16,7 +16,6 @@ In conclusion, the Monocam 3D handtracking module is a technology that has the p
 
 describtion of codes and how we done it.
 
----
 
 ### 1.1. How to Recognize & Get Coordinates of a Hand?
 
@@ -36,7 +35,7 @@ hands, img = detector.findHands(img)
 ![Untitled](https://github.com/Grad-Project-Team6/3DHandTracking_Python/assets/92291084/7c5221b0-53a7-4bfa-9b73-11e80225de3f)
 
 
----
+
 
 ### 1.2. How To Get Distance with Monocam
 
@@ -68,7 +67,7 @@ distance = int(math.sqrt((y2 - y1) ** 2 + (x2 - x1) ** 2))
 
 First, we obtained the “raw distance” perceived by the camera from a reference distance (we chose 20cm). Then aligned those coordinates with the actual length. Subsequently, we created a regression function based on this ratio for different distances. Using this regression function, we were able to measure the distance of the hand.
 
----
+
 
 ### 1.3. How to Get Coordinates transferred to Unity
 
@@ -175,7 +174,6 @@ public class HandTracking : MonoBehaviour
 
 brief video demonstrations
 
----
 
 ### 2.1. Prototype
 
@@ -229,14 +227,15 @@ https://github.com/Grad-Project-Team6/3DHandTracking_Python/assets/92291084/271b
 We created various objects such as switches, buttons, and sphere objects to test the potential applications of our product. These objects allowed us to explore interactive scenarios where users could manipulate virtual elements using hand gestures.
 
 
-https://github.com/Grad-Project-Team6/3DHandTracking_Python/assets/92291084/ffb3f150-b1b6-4020-96bf-45f5b578e63c
+
+https://github.com/Grad-Project-Team6/3DHandTracking_Python/assets/92291084/df3f7082-5f63-4a85-8f37-a76356da171d
+
 
 
 ---
 
 ## 3. Future Plans
 
----
 
 For achieving more precise distance recognition, transitioning from regression-based methods to a deep learning model seems necessary.
 
@@ -250,7 +249,6 @@ Finally, it appears necessary to explore methods to improve the performance in t
 
 ### Applicable Market Segments:
 
----
 
 #### 1. **Gaming & Metaverse Experience:**
 
@@ -277,7 +275,7 @@ If hand gestures are used for manipulating and interacting with models, it can o
 
 [https://www.youtube.com/watch?v=xH9MNcjYQgA](https://www.youtube.com/watch?v=xH9MNcjYQgA)
 
----
+
 
 #### 3. **Computing Paradigm :**
 
@@ -290,7 +288,6 @@ Similar to how the computing paradigm has shifted from traditional mouse and key
 
 ### Marketing Plan
 
----
 
 #### 1. Introduce Various Tools :
 
